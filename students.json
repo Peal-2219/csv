@@ -1,0 +1,14 @@
+[
+    {
+        "id": 1,
+        "name": "Krish Panchal",
+        "age": 20,
+        "course": "BCA"
+    },
+    {
+        "id": 2,
+        "name": "Peal Ankhiwala",
+        "age": 21,
+        "course": "BBA"
+    }
+]
